@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "01.12.2026 00:00 МСК",
+  "generated_at": "02.12.2026 00:00 МСК",
   "followers": 28,
   "days": [
     {
@@ -1465,6 +1465,17 @@ window.IG_DATA = {
       "likes": 255,
       "comments": 4,
       "saved": 206
+    },
+    {
+      "day": "2026-12-01",
+      "followers": 28,
+      "media_count": 212,
+      "reach_day": 45,
+      "reach_followers": 10,
+      "reach_nonfollowers": 35,
+      "likes": 256,
+      "comments": 4,
+      "saved": 207
     }
   ],
   "posts": [
@@ -1472,14 +1483,14 @@ window.IG_DATA = {
       "date": "2026-11-30",
       "date_human": "30.11.2026",
       "title": "Прибыль в отчёте есть, а на счёте пусто. Знакомо? Элияху Го…",
-      "reach": 12,
-      "views": 46,
-      "likes": 3,
+      "reach": 14,
+      "views": 52,
+      "likes": 4,
       "comments": 0,
-      "saved": 2,
-      "shares": 4,
-      "interactions": 10,
-      "er": 0.8333,
+      "saved": 3,
+      "shares": 7,
+      "interactions": 15,
+      "er": 1.0714,
       "permalink": "https://www.instagram.com/p/DgXCT1rEhWo/"
     },
     {
@@ -1542,14 +1553,14 @@ window.IG_DATA = {
       "date": "2026-11-24",
       "date_human": "24.11.2026",
       "title": "Почему сильные решения принимает тот, кто видит всю схему ц…",
-      "reach": 206,
-      "views": 261,
+      "reach": 207,
+      "views": 262,
       "likes": 7,
       "comments": 0,
       "saved": 5,
       "shares": 7,
       "interactions": 20,
-      "er": 0.0971,
+      "er": 0.0966,
       "permalink": "https://www.instagram.com/reel/DgIBcfgyImJ/"
     },
     {
@@ -1627,7 +1638,7 @@ window.IG_DATA = {
       "date_human": "22.11.2026",
       "title": "Додо открыла первую пиццерию в Сыктывкаре в апреле 2011 год…",
       "reach": 23,
-      "views": 54,
+      "views": 55,
       "likes": 6,
       "comments": 0,
       "saved": 5,
