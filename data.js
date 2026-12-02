@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "02.12.2026 00:00 МСК",
+  "generated_at": "03.12.2026 00:00 МСК",
   "followers": 28,
   "days": [
     {
@@ -1476,6 +1476,17 @@ window.IG_DATA = {
       "likes": 256,
       "comments": 4,
       "saved": 207
+    },
+    {
+      "day": "2026-12-02",
+      "followers": 28,
+      "media_count": 212,
+      "reach_day": 16,
+      "reach_followers": 3,
+      "reach_nonfollowers": 13,
+      "likes": 256,
+      "comments": 4,
+      "saved": 207
     }
   ],
   "posts": [
@@ -1511,14 +1522,14 @@ window.IG_DATA = {
       "date": "2026-11-27",
       "date_human": "27.11.2026",
       "title": "Один плохой месяц в бизнесе случается у всех: сорвался конт…",
-      "reach": 14,
-      "views": 30,
+      "reach": 15,
+      "views": 31,
       "likes": 5,
       "comments": 0,
       "saved": 5,
       "shares": 7,
       "interactions": 19,
-      "er": 1.3571,
+      "er": 1.2667,
       "permalink": "https://www.instagram.com/reel/DgPv1CgyHl6/"
     },
     {
@@ -1637,14 +1648,14 @@ window.IG_DATA = {
       "date": "2026-11-22",
       "date_human": "22.11.2026",
       "title": "Додо открыла первую пиццерию в Сыктывкаре в апреле 2011 год…",
-      "reach": 23,
+      "reach": 24,
       "views": 55,
       "likes": 6,
       "comments": 0,
       "saved": 5,
       "shares": 6,
       "interactions": 19,
-      "er": 0.8261,
+      "er": 0.7917,
       "permalink": "https://www.instagram.com/p/DgCb0Pkiq06/"
     },
     {
