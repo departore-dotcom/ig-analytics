@@ -1,7 +1,7 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "03.12.2026 00:00 МСК",
-  "followers": 28,
+  "generated_at": "04.12.2026 00:00 МСК",
+  "followers": 29,
   "days": [
     {
       "day": "2026-07-21",
@@ -1487,9 +1487,34 @@ window.IG_DATA = {
       "likes": 256,
       "comments": 4,
       "saved": 207
+    },
+    {
+      "day": "2026-12-03",
+      "followers": 29,
+      "media_count": 213,
+      "reach_day": 37,
+      "reach_followers": 7,
+      "reach_nonfollowers": 30,
+      "likes": 255,
+      "comments": 4,
+      "saved": 206
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-03",
+      "date_human": "03.12.2026",
+      "title": "ВкусВилл за 2025 год закрыл 286 магазинов, а выручка всё ра…",
+      "reach": 12,
+      "views": 29,
+      "likes": 3,
+      "comments": 0,
+      "saved": 2,
+      "shares": 1,
+      "interactions": 8,
+      "er": 0.6667,
+      "permalink": "https://www.instagram.com/p/DgewpzVCcqk/"
+    },
     {
       "date": "2026-11-30",
       "date_human": "30.11.2026",
@@ -1522,22 +1547,22 @@ window.IG_DATA = {
       "date": "2026-11-27",
       "date_human": "27.11.2026",
       "title": "Один плохой месяц в бизнесе случается у всех: сорвался конт…",
-      "reach": 15,
-      "views": 31,
+      "reach": 16,
+      "views": 32,
       "likes": 5,
       "comments": 0,
       "saved": 5,
       "shares": 7,
       "interactions": 19,
-      "er": 1.2667,
+      "er": 1.1875,
       "permalink": "https://www.instagram.com/reel/DgPv1CgyHl6/"
     },
     {
       "date": "2026-11-26",
       "date_human": "26.11.2026",
       "title": "«Сумерки»: семья Калленов богата больше трёхсот лет, хотя р…",
-      "reach": 1119,
-      "views": 1237,
+      "reach": 1121,
+      "views": 1239,
       "likes": 10,
       "comments": 0,
       "saved": 5,
@@ -1825,20 +1850,6 @@ window.IG_DATA = {
       "interactions": 19,
       "er": 0.8636,
       "permalink": "https://www.instagram.com/reel/Df4SR1bSfqo/"
-    },
-    {
-      "date": "2026-11-18",
-      "date_human": "18.11.2026",
-      "title": "NVIDIA за два года выросла в 3,5 раза, и чем быстрее она ра…",
-      "reach": 12,
-      "views": 47,
-      "likes": 4,
-      "comments": 0,
-      "saved": 4,
-      "shares": 7,
-      "interactions": 16,
-      "er": 1.3333,
-      "permalink": "https://www.instagram.com/p/Df4Iu_fG1T9/"
     }
   ]
 };
