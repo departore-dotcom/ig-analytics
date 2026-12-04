@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "04.12.2026 00:00 МСК",
+  "generated_at": "05.12.2026 00:00 МСК",
   "followers": 29,
   "days": [
     {
@@ -1498,6 +1498,17 @@ window.IG_DATA = {
       "likes": 255,
       "comments": 4,
       "saved": 206
+    },
+    {
+      "day": "2026-12-04",
+      "followers": 29,
+      "media_count": 213,
+      "reach_day": 43,
+      "reach_followers": 9,
+      "reach_nonfollowers": 34,
+      "likes": 256,
+      "comments": 4,
+      "saved": 207
     }
   ],
   "posts": [
@@ -1505,14 +1516,14 @@ window.IG_DATA = {
       "date": "2026-12-03",
       "date_human": "03.12.2026",
       "title": "ВкусВилл за 2025 год закрыл 286 магазинов, а выручка всё ра…",
-      "reach": 12,
-      "views": 29,
-      "likes": 3,
+      "reach": 17,
+      "views": 42,
+      "likes": 4,
       "comments": 0,
-      "saved": 2,
-      "shares": 1,
-      "interactions": 8,
-      "er": 0.6667,
+      "saved": 3,
+      "shares": 4,
+      "interactions": 13,
+      "er": 0.7647,
       "permalink": "https://www.instagram.com/p/DgewpzVCcqk/"
     },
     {
@@ -1533,14 +1544,14 @@ window.IG_DATA = {
       "date": "2026-11-29",
       "date_human": "29.11.2026",
       "title": "Товар оплачен, лежит на вашей полке, покупатель стоит у кас…",
-      "reach": 11,
-      "views": 51,
+      "reach": 12,
+      "views": 52,
       "likes": 3,
       "comments": 0,
       "saved": 2,
       "shares": 4,
       "interactions": 10,
-      "er": 0.9091,
+      "er": 0.8333,
       "permalink": "https://www.instagram.com/p/DgUdZqVFb6x/"
     },
     {
@@ -1575,14 +1586,14 @@ window.IG_DATA = {
       "date": "2026-11-25",
       "date_human": "25.11.2026",
       "title": "Когда ты один принимаешь решения в бизнесе, сомнения приход…",
-      "reach": 130,
-      "views": 181,
+      "reach": 131,
+      "views": 182,
       "likes": 5,
       "comments": 0,
       "saved": 4,
       "shares": 7,
       "interactions": 17,
-      "er": 0.1308,
+      "er": 0.1298,
       "permalink": "https://www.instagram.com/reel/DgKmO3-yeu5/"
     },
     {
@@ -1617,14 +1628,14 @@ window.IG_DATA = {
       "date": "2026-11-23",
       "date_human": "23.11.2026",
       "title": "«Король Лев»: территория прайда превратилась в пустыню без…",
-      "reach": 8,
-      "views": 20,
+      "reach": 9,
+      "views": 21,
       "likes": 5,
       "comments": 0,
       "saved": 4,
       "shares": 7,
       "interactions": 17,
-      "er": 2.125,
+      "er": 1.8889,
       "permalink": "https://www.instagram.com/reel/DgFdNMQy_qO/"
     },
     {
