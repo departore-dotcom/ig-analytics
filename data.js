@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "06.12.2026 00:00 МСК",
+  "generated_at": "07.12.2026 00:00 МСК",
   "followers": 29,
   "days": [
     {
@@ -1520,6 +1520,17 @@ window.IG_DATA = {
       "likes": 256,
       "comments": 4,
       "saved": 207
+    },
+    {
+      "day": "2026-12-06",
+      "followers": 29,
+      "media_count": 213,
+      "reach_day": 23,
+      "reach_followers": 2,
+      "reach_nonfollowers": 21,
+      "likes": 254,
+      "comments": 4,
+      "saved": 207
     }
   ],
   "posts": [
@@ -1569,14 +1580,14 @@ window.IG_DATA = {
       "date": "2026-11-27",
       "date_human": "27.11.2026",
       "title": "Один плохой месяц в бизнесе случается у всех: сорвался конт…",
-      "reach": 17,
-      "views": 34,
+      "reach": 18,
+      "views": 35,
       "likes": 5,
       "comments": 0,
       "saved": 5,
       "shares": 7,
       "interactions": 19,
-      "er": 1.1176,
+      "er": 1.0556,
       "permalink": "https://www.instagram.com/reel/DgPv1CgyHl6/"
     },
     {
