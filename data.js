@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "07.12.2026 00:00 МСК",
+  "generated_at": "08.12.2026 00:00 МСК",
   "followers": 29,
   "days": [
     {
@@ -1531,21 +1531,46 @@ window.IG_DATA = {
       "likes": 254,
       "comments": 4,
       "saved": 207
+    },
+    {
+      "day": "2026-12-07",
+      "followers": 29,
+      "media_count": 214,
+      "reach_day": 27,
+      "reach_followers": 6,
+      "reach_nonfollowers": 21,
+      "likes": 252,
+      "comments": 4,
+      "saved": 205
     }
   ],
   "posts": [
     {
+      "date": "2026-12-07",
+      "date_human": "07.12.2026",
+      "title": "С 1 декабря в отчётах Ozon нет строки «Баллы за скидки», и…",
+      "reach": 5,
+      "views": 26,
+      "likes": 2,
+      "comments": 0,
+      "saved": 1,
+      "shares": 3,
+      "interactions": 7,
+      "er": 1.4,
+      "permalink": "https://www.instagram.com/p/DgpkIorCFoq/"
+    },
+    {
       "date": "2026-12-03",
       "date_human": "03.12.2026",
       "title": "ВкусВилл за 2025 год закрыл 286 магазинов, а выручка всё ра…",
-      "reach": 20,
-      "views": 50,
+      "reach": 21,
+      "views": 52,
       "likes": 4,
       "comments": 0,
       "saved": 3,
       "shares": 4,
       "interactions": 13,
-      "er": 0.65,
+      "er": 0.619,
       "permalink": "https://www.instagram.com/p/DgewpzVCcqk/"
     },
     {
@@ -1869,20 +1894,6 @@ window.IG_DATA = {
       "interactions": 31,
       "er": 0.0282,
       "permalink": "https://www.instagram.com/reel/Df4ko5iy_kV/"
-    },
-    {
-      "date": "2026-11-18",
-      "date_human": "18.11.2026",
-      "title": "Себестоимость в расчёте одна, а по факту выходит в полтора-…",
-      "reach": 22,
-      "views": 49,
-      "likes": 5,
-      "comments": 0,
-      "saved": 5,
-      "shares": 7,
-      "interactions": 19,
-      "er": 0.8636,
-      "permalink": "https://www.instagram.com/reel/Df4SR1bSfqo/"
     }
   ]
 };
