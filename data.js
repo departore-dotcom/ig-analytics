@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "10.12.2026 00:00 МСК",
+  "generated_at": "11.12.2026 00:00 МСК",
   "followers": 28,
   "days": [
     {
@@ -1564,21 +1564,60 @@ window.IG_DATA = {
       "likes": 252,
       "comments": 4,
       "saved": 205
+    },
+    {
+      "day": "2026-12-10",
+      "followers": 28,
+      "media_count": 216,
+      "reach_day": 150,
+      "reach_followers": 9,
+      "reach_nonfollowers": 141,
+      "likes": 249,
+      "comments": 4,
+      "saved": 202
     }
   ],
   "posts": [
     {
+      "date": "2026-12-10",
+      "date_human": "10.12.2026",
+      "title": "Когда в бизнесе прижало, кажется, что вариантов два: закрыт…",
+      "reach": 127,
+      "views": 149,
+      "likes": 3,
+      "comments": 0,
+      "saved": 2,
+      "shares": 4,
+      "interactions": 10,
+      "er": 0.0787,
+      "permalink": "https://www.instagram.com/reel/DgxBYY-OyYD/"
+    },
+    {
+      "date": "2026-12-10",
+      "date_human": "10.12.2026",
+      "title": "Один и тот же товар в одном и том же магазине стоит для вас…",
+      "reach": 6,
+      "views": 20,
+      "likes": 3,
+      "comments": 0,
+      "saved": 2,
+      "shares": 4,
+      "interactions": 10,
+      "er": 1.6667,
+      "permalink": "https://www.instagram.com/p/DgwzhwkDgMJ/"
+    },
+    {
       "date": "2026-12-07",
       "date_human": "07.12.2026",
       "title": "С 1 декабря в отчётах Ozon нет строки «Баллы за скидки», и…",
-      "reach": 7,
-      "views": 30,
-      "likes": 2,
+      "reach": 8,
+      "views": 31,
+      "likes": 3,
       "comments": 0,
       "saved": 1,
-      "shares": 3,
-      "interactions": 7,
-      "er": 1.0,
+      "shares": 4,
+      "interactions": 9,
+      "er": 1.125,
       "permalink": "https://www.instagram.com/p/DgpkIorCFoq/"
     },
     {
@@ -1888,34 +1927,6 @@ window.IG_DATA = {
       "interactions": 18,
       "er": 1.8,
       "permalink": "https://www.instagram.com/p/Df6tcu5FJAA/"
-    },
-    {
-      "date": "2026-11-18",
-      "date_human": "18.11.2026",
-      "title": "Селлер уверен, что вся матрица продаётся с маржой 30% и всё…",
-      "reach": 12,
-      "views": 38,
-      "likes": 4,
-      "comments": 0,
-      "saved": 4,
-      "shares": 7,
-      "interactions": 16,
-      "er": 1.3333,
-      "permalink": "https://www.instagram.com/reel/Df45wbGSkDV/"
-    },
-    {
-      "date": "2026-11-18",
-      "date_human": "18.11.2026",
-      "title": "Шахта перевыполняет план, по отчёту прибыль, а на счёте пус…",
-      "reach": 1098,
-      "views": 1262,
-      "likes": 11,
-      "comments": 2,
-      "saved": 8,
-      "shares": 8,
-      "interactions": 31,
-      "er": 0.0282,
-      "permalink": "https://www.instagram.com/reel/Df4ko5iy_kV/"
     }
   ]
 };
