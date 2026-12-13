@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "13.12.2026 00:00 МСК",
+  "generated_at": "14.12.2026 00:00 МСК",
   "followers": 29,
   "days": [
     {
@@ -1597,6 +1597,17 @@ window.IG_DATA = {
       "likes": 249,
       "comments": 4,
       "saved": 202
+    },
+    {
+      "day": "2026-12-13",
+      "followers": 29,
+      "media_count": 216,
+      "reach_day": 13,
+      "reach_followers": 4,
+      "reach_nonfollowers": 9,
+      "likes": 249,
+      "comments": 4,
+      "saved": 202
     }
   ],
   "posts": [
@@ -1604,28 +1615,28 @@ window.IG_DATA = {
       "date": "2026-12-10",
       "date_human": "10.12.2026",
       "title": "Когда в бизнесе прижало, кажется, что вариантов два: закрыт…",
-      "reach": 128,
-      "views": 150,
+      "reach": 129,
+      "views": 153,
       "likes": 3,
       "comments": 0,
       "saved": 2,
       "shares": 4,
       "interactions": 10,
-      "er": 0.0781,
+      "er": 0.0775,
       "permalink": "https://www.instagram.com/reel/DgxBYY-OyYD/"
     },
     {
       "date": "2026-12-10",
       "date_human": "10.12.2026",
       "title": "Один и тот же товар в одном и том же магазине стоит для вас…",
-      "reach": 7,
+      "reach": 8,
       "views": 22,
       "likes": 3,
       "comments": 0,
       "saved": 2,
       "shares": 4,
       "interactions": 10,
-      "er": 1.4286,
+      "er": 1.25,
       "permalink": "https://www.instagram.com/p/DgwzhwkDgMJ/"
     },
     {
@@ -1730,14 +1741,14 @@ window.IG_DATA = {
       "date": "2026-11-24",
       "date_human": "24.11.2026",
       "title": "Почему сильные решения принимает тот, кто видит всю схему ц…",
-      "reach": 207,
-      "views": 263,
+      "reach": 208,
+      "views": 264,
       "likes": 7,
       "comments": 0,
       "saved": 5,
       "shares": 7,
       "interactions": 20,
-      "er": 0.0966,
+      "er": 0.0962,
       "permalink": "https://www.instagram.com/reel/DgIBcfgyImJ/"
     },
     {
