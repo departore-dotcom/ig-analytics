@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "14.12.2026 00:00 МСК",
+  "generated_at": "15.12.2026 00:00 МСК",
   "followers": 29,
   "days": [
     {
@@ -1608,9 +1608,34 @@ window.IG_DATA = {
       "likes": 249,
       "comments": 4,
       "saved": 202
+    },
+    {
+      "day": "2026-12-14",
+      "followers": 29,
+      "media_count": 217,
+      "reach_day": 19,
+      "reach_followers": 7,
+      "reach_nonfollowers": 12,
+      "likes": 248,
+      "comments": 4,
+      "saved": 200
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-14",
+      "date_human": "14.12.2026",
+      "title": "Fix Price за полгода продал на 163 млрд рублей, а чистыми и…",
+      "reach": 6,
+      "views": 28,
+      "likes": 3,
+      "comments": 0,
+      "saved": 1,
+      "shares": 4,
+      "interactions": 9,
+      "er": 1.5,
+      "permalink": "https://www.instagram.com/p/Dg7GtM8AXHX/"
+    },
     {
       "date": "2026-12-10",
       "date_human": "10.12.2026",
@@ -1629,14 +1654,14 @@ window.IG_DATA = {
       "date": "2026-12-10",
       "date_human": "10.12.2026",
       "title": "Один и тот же товар в одном и том же магазине стоит для вас…",
-      "reach": 8,
-      "views": 22,
+      "reach": 10,
+      "views": 24,
       "likes": 3,
       "comments": 0,
       "saved": 2,
       "shares": 4,
       "interactions": 10,
-      "er": 1.25,
+      "er": 1.0,
       "permalink": "https://www.instagram.com/p/DgwzhwkDgMJ/"
     },
     {
@@ -1946,20 +1971,6 @@ window.IG_DATA = {
       "interactions": 20,
       "er": 0.7407,
       "permalink": "https://www.instagram.com/reel/Df63u_-Sf9G/"
-    },
-    {
-      "date": "2026-11-19",
-      "date_human": "19.11.2026",
-      "title": "Продажи за месяц выросли вдвое, а платить поставщику нечем.…",
-      "reach": 11,
-      "views": 35,
-      "likes": 5,
-      "comments": 0,
-      "saved": 5,
-      "shares": 7,
-      "interactions": 18,
-      "er": 1.6364,
-      "permalink": "https://www.instagram.com/p/Df6tcu5FJAA/"
     }
   ]
 };
