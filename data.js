@@ -1,6 +1,6 @@
 window.IG_DATA = {
   "account": "@teslenko_mv",
-  "generated_at": "21.12.2026 00:00 МСК",
+  "generated_at": "22.12.2026 00:00 МСК",
   "followers": 29,
   "days": [
     {
@@ -1685,35 +1685,74 @@ window.IG_DATA = {
       "likes": 327,
       "comments": 6,
       "saved": 231
+    },
+    {
+      "day": "2026-12-21",
+      "followers": 29,
+      "media_count": 232,
+      "reach_day": 1448,
+      "reach_followers": 7,
+      "reach_nonfollowers": 1442,
+      "likes": 332,
+      "comments": 6,
+      "saved": 231
     }
   ],
   "posts": [
     {
+      "date": "2026-12-21",
+      "date_human": "21.12.2026",
+      "title": "Когда до зарплаты три дня, а денег на счёте не хватает, ски…",
+      "reach": 7,
+      "views": 18,
+      "likes": 4,
+      "comments": 0,
+      "saved": 3,
+      "shares": 9,
+      "interactions": 17,
+      "er": 2.4286,
+      "permalink": "https://www.instagram.com/p/DhNIPcBjvn7/"
+    },
+    {
+      "date": "2026-12-21",
+      "date_human": "21.12.2026",
+      "title": "Когда ты последний раз сам открывал банковскую выписку? В «…",
+      "reach": 1306,
+      "views": 1543,
+      "likes": 11,
+      "comments": 0,
+      "saved": 5,
+      "shares": 9,
+      "interactions": 27,
+      "er": 0.0207,
+      "permalink": "https://www.instagram.com/reel/DhNBL3wRIsL/"
+    },
+    {
       "date": "2026-12-19",
       "date_human": "19.12.2026",
       "title": "Партнёр просит процент с каждой продажи, а сколько останетс…",
-      "reach": 1171,
+      "reach": 1173,
       "views": 1356,
       "likes": 15,
       "comments": 0,
       "saved": 8,
       "shares": 9,
       "interactions": 33,
-      "er": 0.0282,
+      "er": 0.0281,
       "permalink": "https://www.instagram.com/reel/DhIodikBVfF/"
     },
     {
       "date": "2026-12-19",
       "date_human": "19.12.2026",
       "title": "Люблю это чувство… как его там?",
-      "reach": 1159,
-      "views": 1410,
+      "reach": 1168,
+      "views": 1419,
       "likes": 37,
       "comments": 1,
       "saved": 9,
       "shares": 15,
       "interactions": 64,
-      "er": 0.0552,
+      "er": 0.0548,
       "permalink": "https://www.instagram.com/reel/DhIMlgdBZIu/"
     },
     {
@@ -1748,14 +1787,14 @@ window.IG_DATA = {
       "date": "2026-12-17",
       "date_human": "17.12.2026",
       "title": "Тебе предлагают сделку на миллионы, а ты уже прикидываешь,…",
-      "reach": 149,
-      "views": 183,
+      "reach": 150,
+      "views": 184,
       "likes": 5,
       "comments": 0,
       "saved": 3,
       "shares": 8,
       "interactions": 17,
-      "er": 0.1141,
+      "er": 0.1133,
       "permalink": "https://www.instagram.com/reel/DhDe3x8h3dX/"
     },
     {
@@ -1818,14 +1857,14 @@ window.IG_DATA = {
       "date": "2026-12-16",
       "date_human": "16.12.2026",
       "title": "Думаешь, мелкие строки в отчёте тебя не касаются? В «Дьявол…",
-      "reach": 1392,
-      "views": 1658,
+      "reach": 1395,
+      "views": 1659,
       "likes": 33,
       "comments": 0,
       "saved": 11,
       "shares": 8,
       "interactions": 54,
-      "er": 0.0388,
+      "er": 0.0387,
       "permalink": "https://www.instagram.com/reel/DhAJQG0hV9y/"
     },
     {
@@ -1833,7 +1872,7 @@ window.IG_DATA = {
       "date_human": "15.12.2026",
       "title": "Поместье в «Джентльменах» выглядит как наследство мечты, но…",
       "reach": 728,
-      "views": 899,
+      "views": 901,
       "likes": 6,
       "comments": 0,
       "saved": 6,
@@ -2009,34 +2048,6 @@ window.IG_DATA = {
       "interactions": 17,
       "er": 0.1278,
       "permalink": "https://www.instagram.com/reel/DgKmO3-yeu5/"
-    },
-    {
-      "date": "2026-11-24",
-      "date_human": "24.11.2026",
-      "title": "Почему сильные решения принимает тот, кто видит всю схему ц…",
-      "reach": 208,
-      "views": 264,
-      "likes": 7,
-      "comments": 0,
-      "saved": 5,
-      "shares": 7,
-      "interactions": 20,
-      "er": 0.0962,
-      "permalink": "https://www.instagram.com/reel/DgIBcfgyImJ/"
-    },
-    {
-      "date": "2026-11-24",
-      "date_human": "24.11.2026",
-      "title": "Берёшь новый кредит, чтобы закрыть старый, и кажется, что э…",
-      "reach": 10,
-      "views": 29,
-      "likes": 4,
-      "comments": 0,
-      "saved": 4,
-      "shares": 7,
-      "interactions": 16,
-      "er": 1.6,
-      "permalink": "https://www.instagram.com/reel/DgHvqMXy1g9/"
     }
   ]
 };
